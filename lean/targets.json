@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014902-ABCA-AdmissibleSequenceMinimumAverageExactTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c954af1b3ea38c3c57addb4d22a7614308886d4efe15d5d9b9e782516571f409",
+      "source": {
+        "revision": "051f0a6b140986cbdb433341f0fcc082d659ba11",
+        "path": "README.md",
+        "sha256": "da1d8c90cae686fac166892b7dd97ef92e6d0c2a8de0b6e199e90fb1673d1f06",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 108 (PDF page 20), Section 6, item 5, the admissibility definition and equation (6), “Also determine or estimate”. Finite exact values for lengths 1 through 147 from Jack’s b-file-S.txt, lines 1–147.",
+        "prior_credit": "Erdős introduces the extremal problem under P. D. T. A. Elliott’s name and explicitly asks for the minimum average in equation (6). Leandre Jack reported the exact minimum sums for lengths 1 through 147 on September 5, 2026. His two exact searches use branch-and-bound over increasing tuples and enumeration of omitted residue classes with the smallest sieve survivors. They agree on the minimum sums and the sets of minimizing tuples throughout the tabulated range. Dividing by the length gives the exact minimum averages for that finite part of the question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k$ with $1\\leq k\\leq147$, let $S(k)$ be the minimum of $a_1+\\cdots+a_k$ over the admissible sequences of length $k$. The minimum average is $B(k)=S(k)/k$.\n\nIn the table, each pair gives the length $k$ followed by the minimum sum $t_k$. For every length in this range, the claim is that an admissible sequence attains the sum $t_k$ and that every admissible sequence of that length has sum at least $t_k$. Thus $S(k)=t_k$ and $B(k)=t_k/k$.\n\nMinimum-sum table (length $k$ → sum $t_k$)\n1 → 0 · 2 → 2 · 3 → 8 · 4 → 16 · 5 → 28 · 6 → 46 · 7 → 66\n8 → 92 · 9 → 122 · 10 → 154 · 11 → 190 · 12 → 232 · 13 → 280 · 14 → 330\n15 → 386 · 16 → 448 · 17 → 516 · 18 → 588 · 19 → 666 · 20 → 752 · 21 → 842\n22 → 938 · 23 → 1036 · 24 → 1138 · 25 → 1248 · 26 → 1364 · 27 → 1484 · 28 → 1612\n29 → 1744 · 30 → 1882 · 31 → 2022 · 32 → 2168 · 33 → 2320 · 34 → 2476 · 35 → 2634\n36 → 2796 · 37 → 2964 · 38 → 3140 · 39 → 3322 · 40 → 3508 · 41 → 3696 · 42 → 3894\n43 → 4094 · 44 → 4304 · 45 → 4516 · 46 → 4732 · 47 → 4962 · 48 → 5202 · 49 → 5444\n50 → 5690 · 51 → 5942 · 52 → 6202 · 53 → 6468 · 54 → 6738 · 55 → 7010 · 56 → 7288\n57 → 7570 · 58 → 7858 · 59 → 8164 · 60 → 8472 · 61 → 8784 · 62 → 9104 · 63 → 9440\n64 → 9778 · 65 → 10120 · 66 → 10468 · 67 → 10818 · 68 → 11180 · 69 → 11552 · 70 → 11932\n71 → 12318 · 72 → 12710 · 73 → 13106 · 74 → 13516 · 75 → 13936 · 76 → 14358 · 77 → 14784\n78 → 15212 · 79 → 15650 · 80 → 16100 · 81 → 16552 · 82 → 17014 · 83 → 17482 · 84 → 17952\n85 → 18428 · 86 → 18916 · 87 → 19408 · 88 → 19906 · 89 → 20412 · 90 → 20922 · 91 → 21434\n92 → 21950 · 93 → 22474 · 94 → 23004 · 95 → 23540 · 96 → 24088 · 97 → 24640 · 98 → 25198\n99 → 25770 · 100 → 26352 · 101 → 26942 · 102 → 27538 · 103 → 28138 · 104 → 28744 · 105 → 29352\n106 → 29970 · 107 → 30590 · 108 → 31220 · 109 → 31862 · 110 → 32502 · 111 → 33148 · 112 → 33796\n113 → 34450 · 114 → 35108 · 115 → 35768 · 116 → 36438 · 117 → 37116 · 118 → 37800 · 119 → 38500\n120 → 39206 · 121 → 39926 · 122 → 40650 · 123 → 41380 · 124 → 42124 · 125 → 42878 · 126 → 43634\n127 → 44394 · 128 → 45168 · 129 → 45948 · 130 → 46744 · 131 → 47542 · 132 → 48348 · 133 → 49152\n134 → 49958 · 135 → 50770 · 136 → 51592 · 137 → 52428 · 138 → 53270 · 139 → 54122 · 140 → 54976\n141 → 55840 · 142 → 56710 · 143 → 57586 · 144 → 58470 · 145 → 59364 · 146 → 60270 · 147 → 61190",
+          "title": "Exact minimum averages of admissible sequences of lengths one through 147",
+          "value": "Formalize the reported finite determination of Elliott’s minimum average, including attainment and minimality at each of the 147 lengths."
+        },
+        "zh": {
+          "statement": "对每个满足 $1\\leq k\\leq147$ 的整数 $k$，令 $S(k)$ 为所有长度为 $k$ 的可容许序列中$a_1+\\cdots+a_k$ 的最小值。最小平均值为 $B(k)=S(k)/k$。\n\n下表逐项给出长度 $k$ 及其最小和 $t_k$。命题断言，对该范围内每个长度，都有一个可容许序列的元素和等于 $t_k$，并且同长度的每个可容许序列的元素和都至少为 $t_k$。因此 $S(k)=t_k$，且 $B(k)=t_k/k$。\n\n最小和表（长度 $k$ → 最小和 $t_k$）\n1 → 0 · 2 → 2 · 3 → 8 · 4 → 16 · 5 → 28 · 6 → 46 · 7 → 66\n8 → 92 · 9 → 122 · 10 → 154 · 11 → 190 · 12 → 232 · 13 → 280 · 14 → 330\n15 → 386 · 16 → 448 · 17 → 516 · 18 → 588 · 19 → 666 · 20 → 752 · 21 → 842\n22 → 938 · 23 → 1036 · 24 → 1138 · 25 → 1248 · 26 → 1364 · 27 → 1484 · 28 → 1612\n29 → 1744 · 30 → 1882 · 31 → 2022 · 32 → 2168 · 33 → 2320 · 34 → 2476 · 35 → 2634\n36 → 2796 · 37 → 2964 · 38 → 3140 · 39 → 3322 · 40 → 3508 · 41 → 3696 · 42 → 3894\n43 → 4094 · 44 → 4304 · 45 → 4516 · 46 → 4732 · 47 → 4962 · 48 → 5202 · 49 → 5444\n50 → 5690 · 51 → 5942 · 52 → 6202 · 53 → 6468 · 54 → 6738 · 55 → 7010 · 56 → 7288\n57 → 7570 · 58 → 7858 · 59 → 8164 · 60 → 8472 · 61 → 8784 · 62 → 9104 · 63 → 9440\n64 → 9778 · 65 → 10120 · 66 → 10468 · 67 → 10818 · 68 → 11180 · 69 → 11552 · 70 → 11932\n71 → 12318 · 72 → 12710 · 73 → 13106 · 74 → 13516 · 75 → 13936 · 76 → 14358 · 77 → 14784\n78 → 15212 · 79 → 15650 · 80 → 16100 · 81 → 16552 · 82 → 17014 · 83 → 17482 · 84 → 17952\n85 → 18428 · 86 → 18916 · 87 → 19408 · 88 → 19906 · 89 → 20412 · 90 → 20922 · 91 → 21434\n92 → 21950 · 93 → 22474 · 94 → 23004 · 95 → 23540 · 96 → 24088 · 97 → 24640 · 98 → 25198\n99 → 25770 · 100 → 26352 · 101 → 26942 · 102 → 27538 · 103 → 28138 · 104 → 28744 · 105 → 29352\n106 → 29970 · 107 → 30590 · 108 → 31220 · 109 → 31862 · 110 → 32502 · 111 → 33148 · 112 → 33796\n113 → 34450 · 114 → 35108 · 115 → 35768 · 116 → 36438 · 117 → 37116 · 118 → 37800 · 119 → 38500\n120 → 39206 · 121 → 39926 · 122 → 40650 · 123 → 41380 · 124 → 42124 · 125 → 42878 · 126 → 43634\n127 → 44394 · 128 → 45168 · 129 → 45948 · 130 → 46744 · 131 → 47542 · 132 → 48348 · 133 → 49152\n134 → 49958 · 135 → 50770 · 136 → 51592 · 137 → 52428 · 138 → 53270 · 139 → 54122 · 140 → 54976\n141 → 55840 · 142 → 56710 · 143 → 57586 · 144 → 58470 · 145 → 59364 · 146 → 60270 · 147 → 61190",
+          "title": "长度为一至 147 的可容许序列的最小平均值精确表",
+          "value": "形式化埃利奥特最小平均值问题的有限计算成果，逐项刻画这 147 个长度的最小和及其可达性。"
+        }
+      }
+    }
+  }
 }
